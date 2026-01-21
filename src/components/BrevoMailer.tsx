@@ -30,7 +30,7 @@ const BrevoMailer: React.FC = () => {
         body: JSON.stringify({
           sender: {
             name: "UNIFY Test",
-            email: "your_verified_sender_email@gmail.com", // ✅ must be verified in Brevo
+            email: "devashish@bigwigmedia.in", // ✅ must be verified in Brevo
           },
           to: [{ email }],
           subject: "✅ Test Email from React",
